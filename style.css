@@ -1,0 +1,64 @@
+/* TEMA FANCY BIRU MUDA */
+:root {
+    --light-blue: #ebf5fb;       
+    --primary-blue: #3498db;     
+    --dark-blue: #21618c;        
+    --fancy-shadow: 0 8px 32px 0 rgba(52, 152, 219, 0.2); 
+}
+
+body {
+    background: linear-gradient(135deg, var(--light-blue), #d6eaf8);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.floating-element {
+    animation: float 3s ease-in-out infinite;
+}
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
+}
+
+#login-screen {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: linear-gradient(135deg, var(--primary-blue), var(--dark-blue));
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-box {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: var(--fancy-shadow);
+    text-align: center;
+    width: 350px;
+}
+
+.card-fancy {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
+    border: none;
+    border-radius: 15px;
+    box-shadow: var(--fancy-shadow);
+}
+
+.btn-fancy {
+    background-color: var(--primary-blue);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 8px 20px;
+    transition: 0.3s;
+}
+.btn-fancy:hover {
+    background-color: var(--dark-blue);
+    color: white;
+    transform: scale(1.05);
+}

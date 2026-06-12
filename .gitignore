@@ -1,0 +1,7 @@
+# Abaikan file media yang ukurannya besar
+videoku.mp4
+musikku.mp3
+
+# Abaikan foto-foto hasil upload user (opsional, tapi disarankan)
+uploads/*
+!uploads/.gitkeep
